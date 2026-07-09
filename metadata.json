@@ -1,0 +1,6 @@
+{
+  "name": "Chess Vision Trainer",
+  "description": "Improve your chess visualization, blindfold play, and mental calculation through adaptive training and an AI chess coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
